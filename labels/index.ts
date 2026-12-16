@@ -59,7 +59,7 @@ async function render() {
   const dataSource = vectorQuerySource({
     ...cartoConfig,
     sqlQuery: `SELECT geom, population, name 
-      FROM cartobq.public_account.cities_1000 
+      FROM `carto-public-resources.public_account.cities_1000` 
         WHERE population > 0
         ORDER BY population DESC`
   });

@@ -62,7 +62,7 @@ async function initSources() {
 
   sankeyDataSource = await vectorQuerySource({
     ...cartoConfig,
-    sqlQuery: `SELECT * FROM cartobq.docs.nyc_citibike_neighborhood_flows`
+    sqlQuery: `SELECT * FROM `carto-public-resources.docs.nyc_citibike_neighborhood_flows``
   });
 
   ntaDataSource = await vectorQuerySource({
@@ -71,7 +71,7 @@ async function initSources() {
       ANY_VALUE(geom) as geom,
       start_name,
       SUM(trip_count) as total_trip_count
-    FROM cartobq.docs.nyc_citibike_neighborhood_flows
+    FROM `carto-public-resources.docs.nyc_citibike_neighborhood_flows`
     GROUP BY 2`
   });
 

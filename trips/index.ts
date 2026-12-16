@@ -80,7 +80,7 @@ async function initialize() {
 
   const data = await query({
     ...cartoConfig,
-    sqlQuery: 'SELECT geom, vendor, TO_JSON_STRING(timestamps) AS timestamps FROM cartobq.public_account.new_york_trips'
+    sqlQuery: 'SELECT geom, vendor, TO_JSON_STRING(timestamps) AS timestamps FROM `carto-public-resources.public_account.new_york_trips`'
   });
 
   const buildingsSource = vectorQuerySource({

@@ -25,7 +25,7 @@ const formatNumber = number =>
 function render() {
   const source = vectorQuerySource({
     ...cartoConfig,
-    sqlQuery: `SELECT geom, country_name, continent_name, pop_2015 FROM cartobq.public_account.world_population_2015 WHERE pop_2015 between @min and @max ORDER BY pop_2015 DESC`,
+    sqlQuery: `SELECT geom, country_name, continent_name, pop_2015 FROM `carto-public-resources.public_account.world_population_2015` WHERE pop_2015 between @min and @max ORDER BY pop_2015 DESC`,
     queryParameters: { min: MIN_POPULATION, max: selectedMaxPopulation }
   });
 
