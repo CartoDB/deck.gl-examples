@@ -73,7 +73,7 @@ function render() {
     dataResolution: 8,
     aggregationExp: `${aggregationExp} as value, any_value(urbanity) as urbanity`,
     sqlQuery:
-      'SELECT * FROM cartobq.public_account.derived_spatialfeatures_usa_h3int_res8_v1_yearly_v2'
+      'SELECT * FROM `carto-public-resources.public_account.derived_spatialfeatures_usa_h3int_res8_v1_yearly_v2`'
   });
   renderWidgets();
   renderLayers();

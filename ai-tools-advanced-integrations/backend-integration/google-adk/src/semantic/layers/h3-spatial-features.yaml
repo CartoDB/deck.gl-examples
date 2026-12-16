@@ -8,7 +8,7 @@ semantic_model:
 
   datasets:
     - name: usa_spatial_features_h3
-      source: cartobq.public_account.derived_spatialfeatures_usa_h3int_res8_v1_yearly_v2
+      source: carto-public-resources.public_account.derived_spatialfeatures_usa_h3int_res8_v1_yearly_v2
       description: "Demographics, POIs, elevation, and climate data aggregated at H3 resolution 8 for the USA"
       primary_key: [h3]
       ai_context:

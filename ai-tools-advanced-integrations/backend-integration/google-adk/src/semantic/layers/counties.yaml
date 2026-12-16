@@ -8,7 +8,7 @@ semantic_model:
 
   datasets:
     - name: higher_edu_by_county
-      source: cartobq.public_account.higher_edu_by_county
+      source: carto-public-resources.public_account.higher_edu_by_county
       description: "Higher education and election data by US county"
       primary_key: [fips]
       ai_context:

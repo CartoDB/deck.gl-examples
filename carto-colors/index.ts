@@ -61,7 +61,7 @@ function drawLegend(palette: string) {
 function render(palette) {
   const dataSource = vectorQuerySource({
     ...cartoConfig,
-    sqlQuery: 'SELECT fid, geom, pct_higher_ed FROM cartobq.public_account.higher_edu_by_county',
+    sqlQuery: 'SELECT fid, geom, pct_higher_ed FROM `carto-public-resources.public_account.higher_edu_by_county`',
   });
 
   const layers = [

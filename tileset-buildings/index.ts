@@ -19,7 +19,7 @@ const INITIAL_VIEW_STATE = {
 
 const dataSource = vectorTilesetSource({
   ...cartoConfig,
-  tableName: 'cartobq.public_account.osm_buildings_tileset'
+  tableName: 'carto-public-resources.public_account.osm_buildings_tileset'
 });
 
 const deck = new Deck({

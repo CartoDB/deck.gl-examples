@@ -33,7 +33,7 @@ async function initialize() {
   // Fetch Data from CARTO
   const flightsSource = await query({
     ...cartoConfig,
-    sqlQuery: `SELECT time1, time2, lat1, lat2, lon1, lon2, alt1, alt2 FROM cartobq.public_account.animated_deckgl_layer_flights`
+    sqlQuery: `SELECT time1, time2, lat1, lat2, lon1, lon2, alt1, alt2 FROM `carto-public-resources.public_account.animated_deckgl_layer_flights``
   });
 
   const geoJsonWorldLandData = await query({

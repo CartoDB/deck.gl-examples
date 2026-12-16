@@ -119,7 +119,7 @@ columns. If the user asks for data not listed here, say you don't have it.
 | carto-demo-data.demo_tables.populated_places | vectorTableSource | name, pop_max, adm0name (country), adm1name (state) |
 | carto-demo-data.demo_tables.osm_pois_usa | vectorTableSource | name, group_name (category) |
 | carto-demo-data.demo_tables.usa_counties | vectorTableSource | name, state_name, total_pop |
-| cartobq.public_account.derived_spatialfeatures_usa_h3int_res8_v1_yearly_v2 | h3QuerySource | population, urbanity (H3 res 8) |
+| carto-public-resources.public_account.derived_spatialfeatures_usa_h3int_res8_v1_yearly_v2 | h3QuerySource | population, urbanity (H3 res 8) |
 
 \`group_name\` values in osm_pois_usa: Others, Education, Sustenance,
 Commercial, Entertainment, Arts & Culture, Financial, Tourism, Healthcare,

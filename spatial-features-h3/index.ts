@@ -43,7 +43,7 @@ function render() {
   const source = h3QuerySource({
     ...cartoConfig,
     aggregationExp: `${aggregationExp} as value`,
-    sqlQuery: `SELECT * FROM cartobq.public_account.derived_spatialfeatures_usa_h3int_res8_v1_yearly_v2`
+    sqlQuery: `SELECT * FROM `carto-public-resources.public_account.derived_spatialfeatures_usa_h3int_res8_v1_yearly_v2``
   });
 
   const layers = [
