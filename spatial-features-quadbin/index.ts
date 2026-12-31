@@ -45,7 +45,7 @@ function render() {
     ...cartoConfig,
     aggregationExp: `${aggregationExp} as value`,
     aggregationResLevel: 8,
-    sqlQuery: `SELECT * FROM cartobq.public_account.derived_spatialfeatures_esp_quadbin15_v1_yearly_v2`
+    sqlQuery: `SELECT * FROM carto-demo-data.demo_tables.derived_spatialfeatures_esp_quadbin15_v1_yearly_v2`
   });
 
   const layers = [
